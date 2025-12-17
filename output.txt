@@ -1,0 +1,53 @@
+
+########## Тест конструкторов ##########
+
+str1 (пустой): || lenght: 0
+str2 (со строкой): This is str2|| lenght: 12
+str3 (копия str2): This is str2|| lenght: 12
+str4 (перемещение из s2): This is str2|| lenght: 12
+str2 (после перемещения должна быть пустой): || lenght: 0
+
+########## Тест операторов присваивания ##########
+
+str3 = str4: This is str2 = This is str2
+str5 (литерал): This string is initialized with a literal|| length: 41
+
+########## Тест методов доступа ##########
+
+str5.getSize(): 41
+str5.empty(): size != 0
+str2.empty(): size == 0
+
+########## Тест оператора индексаци ##########
+
+str5[0]: T
+str5[1]: h
+str5[str5.getSize()-1]: l
+После str5[0] = 'Q': Qhis string is initialized with a literal
+str6[0] (const): 'T
+
+########## Тест swap ##########
+
+До swap: str1 = Fist string , length = 12; str2 = Second string, length = 13
+После swap: str1 = Second string, length = 13; str2 = Fist string , length = 12
+
+########## Тест конкатенации ##########
+
+Оперпция (+) ссозданием нового объекта: str2 + str1 = Fist string Second string
+Оперпция (+) str3 = str3 + str3 = Fist string Second stringFist string Second string
+Операция (+=) с другой строкой: Изначальная строка: Fist string строка после конкатенации: Fist string Second string
+Операция (+=) с литералом: Изначальная строка: Second string строка после конкатенации: Second stringThis is literal!
+
+########## Тест операций сравнения ##########
+
+str 8 = qwerty str9 =  qwerty str10 = Qwert
+строки str8 и str9 равны
+строки str8 и str10 не равны
+строка str8 больше строки str10
+строка str9 не больше строки str9
+проверка сравнения с литералами. Литерал: Qwert Сравнение с str8 и str10. str8:
+не равны str10: равны
+########## Тест функции replace ##########
+
+строка str 10 = Qwert
+ str10.replace('e', 'o') = Qwort
